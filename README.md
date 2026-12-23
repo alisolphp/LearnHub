@@ -14,6 +14,12 @@
 
 https://LearnHubAI.github.io/
 
+### 🎬 LearnHub in one minute
+
+A short introduction to LearnHub (AI-generated video):
+
+https://github.com/user-attachments/assets/0cb96e1c-b245-42ad-af1a-8e11afc1f962
+
 ---
 
 ## 💪 Some Sample Summary AI-Powered Buttons
